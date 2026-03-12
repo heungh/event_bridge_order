@@ -1,0 +1,30 @@
+# 문서 파일 (이메일, 보고서 등)
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.csv
+*.md.pdf
+
+# 이메일/내부 문서
+*이메일*
+*이슈현황*
+*해결방안_2*.md
+
+# 환경 파일
+.env
+.env.*
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 임시 파일
+*.tmp
+*.bak
+*.swp
